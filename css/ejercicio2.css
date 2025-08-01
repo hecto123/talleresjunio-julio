@@ -1,0 +1,29 @@
+#parrafo1 {
+    background-color: yellow;
+    color: blue;
+    height: 350px; /* Altura definida */
+    width: 400px; /* Ancho definido */
+    border: 2px solid green;
+    overflow: visible;
+}
+    
+   
+#parrafo2 {
+    background-color: blue;
+    color: yellow;
+    height: 250px; /* Altura definida */
+    width: 400px; /* Ancho definido */
+    border: 2px solid violet;
+    overflow: hidden;
+}
+
+
+
+#parrafo3 {
+    background-color: red;
+    color: white;
+    height: 200px; /* Altura definida */
+    width: 500px; /* Ancho definido */
+    border: 2px solid black;
+    overflow: scroll;
+}

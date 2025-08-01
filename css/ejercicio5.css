@@ -1,0 +1,45 @@
+.parrafo1{
+    background-color: aqua;
+    color: navy;
+    width: 50%;
+    height: auto;
+    border: solid 2px;
+    margin-left: auto;
+    margin-right: auto;
+    padding: 10px;
+    padding-top: 10px;
+    padding-bottom: 10px;
+    padding-left: 5px;
+    padding-right: 5px;
+
+}
+.parrafo2{
+    background-color: rebeccapurple;
+    color: black;
+    width: 50%;
+    height: 30%;
+    border: dashed 2px;
+    margin-right: auto;
+    padding-top: 10px;
+    padding-bottom: 10px;
+    padding-left: 5px;
+    padding-right: 5px;
+}
+.parrafo3{
+    background-color: lightcoral;
+    color: white;
+    width: 50%;
+    height: 30%;
+    border: dotted 2px;
+    margin-left: auto;
+    padding: 10px;
+    padding-top: 10px;
+    padding-bottom: 10px;
+    padding-left: 5px;
+    padding-right: 5px;
+}
+#autor{
+    text-align: center;
+    font-style: italic;
+    color:black;
+}
